@@ -41,8 +41,6 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyDrhuGlkRaliHcm6VP88d7_7l7H2ukS3yI',
-    appId: '1:740056193256:web:c6ed95529063c54fbf115d',
     messagingSenderId: '740056193256',
     projectId: 'task-manager-app-79596',
     authDomain: 'task-manager-app-79596.firebaseapp.com',
@@ -51,16 +49,12 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyC0bxBJBPxkGF7yHM4XVGLDpEuz6YZ49ZQ',
-    appId: '1:740056193256:android:2180c7915813ab0bbf115d',
     messagingSenderId: '740056193256',
     projectId: 'task-manager-app-79596',
     storageBucket: 'task-manager-app-79596.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyBNxTOCd-fBXpsMEI0XbR1nZPRi1RPGisk',
-    appId: '1:740056193256:ios:bfaa42a51526ab56bf115d',
     messagingSenderId: '740056193256',
     projectId: 'task-manager-app-79596',
     storageBucket: 'task-manager-app-79596.firebasestorage.app',
@@ -68,8 +62,6 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyBNxTOCd-fBXpsMEI0XbR1nZPRi1RPGisk',
-    appId: '1:740056193256:ios:bfaa42a51526ab56bf115d',
     messagingSenderId: '740056193256',
     projectId: 'task-manager-app-79596',
     storageBucket: 'task-manager-app-79596.firebasestorage.app',
@@ -77,8 +69,6 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyDrhuGlkRaliHcm6VP88d7_7l7H2ukS3yI',
-    appId: '1:740056193256:web:4e95181e274dcea2bf115d',
     messagingSenderId: '740056193256',
     projectId: 'task-manager-app-79596',
     authDomain: 'task-manager-app-79596.firebaseapp.com',
